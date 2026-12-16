@@ -16,7 +16,8 @@
 
 - **Butter-cream by day.** Soft golden surfaces, warm brown text and a hot-pink accent, like a fresh wheel of brie on a sunny picnic blanket.
 - **Candlelit cellar by night.** Dark mode is a cozy cheese cave: deep warm browns, cream text, and the same pink glowing like a little lantern.
-- **A backdrop with holes in it (on purpose).** Swiss-cheese holes bob gently while tiny pink hearts float up the edges. They stay clear of your words and the message box, and they hold perfectly still if your system asks for reduced motion.
+- **A backdrop with holes in it (on purpose).** Swiss-cheese holes bob gently while tiny pink hearts float up the edges. They keep to the sides, out of the way of your words, and they hold perfectly still if your system asks for reduced motion.
+- **Cut to fit any cheeseboard.** Wide window? The full wheel. Narrower window? The same holes and hearts shrink into bite-size pieces and tuck in beside your text. (In a really small one, a tiny heart may nibble the edge of a line.)
 - **No funny business with meaning.** Errors stay red, success stays green and warnings stay amber. Cheesy? Yes. Confusing? Never.
 
 ## 🍷 Pairing notes
